@@ -22,7 +22,7 @@
     "jsonwebtoken": "^8.5.1",
     "mongoose": "^5.11.11",
     "stripe": "^8.130.0",
-    "validator": "^13.5.2"
+    "validator": "^13.15.22"
   },
   "devDependencies": {
     "nodemon": "^2.0.7"
