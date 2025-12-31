@@ -18,7 +18,7 @@
     "concurrently": "^5.3.0",
     "config": "^3.3.3",
     "cookie-parser": "^1.4.5",
-    "express": "^4.17.1",
+    "express": "^4.22.1",
     "jsonwebtoken": "^8.5.1",
     "mongoose": "^5.11.11",
     "stripe": "^8.130.0",
